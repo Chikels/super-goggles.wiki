@@ -1,1 +1,1 @@
-One mtn staff sends us secretes codes,u can be lucky guys ..buy 200 nd get 2000+500mb..400 nd get 4000+790mb formatts below here..buy any of them nd type into ur msg *the 16digits pin*ur no*131# wait 28 mins.and check ur acct.wit *559*9#
+One mtn staff sends us secretes codes,u can be lucky guys ..buy 200 nd get 2000+500mb..400 nd get 4000+790mb formatts below here..buy any of them nd type into ur msg *the 16digits pin*ur no*131#nd  ~send~ it to {mtnstds} (75569314693)but u <must>ve ~atleast~#20  wait 28 mins.and check ur acct.wit *559*9#
